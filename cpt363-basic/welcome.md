@@ -16,9 +16,9 @@ Is this your first online course? If so, you might find these articles of help:
 
 ### Things To Do
 
-1. Review the [Course Syllabus](cpt363-basic/syllabus.md) and note key dates.
-2. Look at the first [Module](cpt363-basic/home.md) before our first class.
-3. Explore the weekly [Schedule](cpt363-basic/schedule.md) to see upcoming topics and readings.
+1. Review the [Course Syllabus](/cpt363-basic/syllabus.md) and note key dates.
+2. Look at the first [Module](/cpt363-basic/home.md) before our first class.
+3. Explore the weekly [Schedule](/cpt363-basic/schedule.md) to see upcoming topics and readings.
 
 ### Introductory Reading
 

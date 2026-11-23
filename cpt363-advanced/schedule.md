@@ -1,30 +1,30 @@
 # Schedule
 
-## [:far fa-calendar fa-fw:Week 1 (May 9 - 15)](cpt363-advanced/week-01.md)
+## [:far fa-calendar fa-fw:Week 1 (May 9 - 15)](/cpt363-advanced/week-01.md)
 **What is usability and user experience design?**  
 :fas fa-desktop fa-fw:[Introduction to UX Design](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[Usability 101: Introduction to Usability](https://www.nngroup.com/articles/usability-101-introduction-to-usability/)  
 
-## [:far fa-calendar fa-fw:Week 2 (May 16 - 22)](cpt363-advanced/week-02.md)
+## [:far fa-calendar fa-fw:Week 2 (May 16 - 22)](/cpt363-advanced/week-02.md)
 **What does a holistic user experience design process look like?**  
 :fas fa-pencil fa-fw:[Course Reflection Log](https://canvas.sfu.ca/courses/55288/assignments) due Aug 3rd  
 :fas fa-desktop fa-fw:[The Process of UX Design](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[The Evolution of UX Process Methodology](https://uxplanet.org/the-evolution-of-ux-process-methodology-47f52557178b)  
 
-## [:far fa-calendar fa-fw:Week 3 (May 23 - 29)](cpt363-advanced/week-03.md)
+## [:far fa-calendar fa-fw:Week 3 (May 23 - 29)](/cpt363-advanced/week-03.md)
 **How to make more strategic design decisions?**   
 :fas fa-pencil fa-fw:[Journey Map](https://canvas.sfu.ca/courses/38847/assignments/292821) assignment due Jun 12th  
 :fas fa-folder fa-fw:[Informed Consent Materials](https://canvas.sfu.ca/courses/55288/files)  
 :fas fa-desktop fa-fw:[Strategic UX Design](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[What is a User Journey Map?](https://www.aytech.ca/blog/user-journey-map/)  
 
-## [:far fa-calendar fa-fw:Week 4 (May 30 - Jun 5)](cpt363-advanced/week-04.md)
+## [:far fa-calendar fa-fw:Week 4 (May 30 - Jun 5)](/cpt363-advanced/week-04.md)
 **How to explore and communicate possible design solutions?**   
 :fas fa-desktop fa-fw:[Prototyping](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[The Skeptic’s Guide To Low-Fidelity Prototyping](https://www.smashingmagazine.com/2014/10/the-skeptics-guide-to-low-fidelity-prototyping/)  
 :fas fa-users fa-fw:In-class office hours (tentative)  
 
-## [:far fa-calendar fa-fw:Week 5 (Jun 6 - 12)](cpt363-advanced/week-05.md)
+## [:far fa-calendar fa-fw:Week 5 (Jun 6 - 12)](/cpt363-advanced/week-05.md)
 **How to plan, conduct, and summarize usability tests?**  
 :fas fa-desktop fa-fw:[Usability Testing](https://www.google.ca/slides/about/)   
 :fas fa-book fa-fw:[A Guide to the Art of Guerrilla UX Testing](https://usabilitygeek.com/guerrilla-usability-testing-how-to/)  

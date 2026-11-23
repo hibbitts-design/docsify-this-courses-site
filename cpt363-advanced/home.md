@@ -6,7 +6,7 @@
 
 ## What’s Happening This Week
 
-**[Week 4 – How to explore and communicate possible design solutions?](cpt363-advanced/week-04.md)**
+**[Week 4 – How to explore and communicate possible design solutions?](/cpt363-advanced/week-04.md)**
 
 ### Important Reminders
 * [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment <span class='badge'>Tue Jun 12 11:59pm PT</span>
@@ -21,7 +21,7 @@
 
 ## Looking Ahead to Next Week
 
-**[Week 5 – How to plan, conduct, and summarize usability tests?](cpt363-advanced/week-05.md)**
+**[Week 5 – How to plan, conduct, and summarize usability tests?](/cpt363-advanced/week-05.md)**
 
 ### Week 5 Required Reading
 

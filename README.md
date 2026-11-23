@@ -54,7 +54,7 @@ To start your own site:
 To add a course:
 
 1. Copy a course folder, such as `cpt363-basic/`, and give it a new name
-2. In all of its Markdown files, change `cpt363-basic/` in the links to the new folder name (links start from the site's top folder)
+2. In all of its Markdown files, change `cpt363-basic/` in the links to the new folder name (links start from the site's top folder – the ones beginning with `/` also work when browsing the repository on GitHub or Codeberg)
    - To change them all at once, open your repository in the GitHub.dev web-based editor (press `.` on its GitHub page), use **Search** to replace them (with the new folder in **files to include**), then commit from **Source Control**
 3. Edit its `home.md`, its modules and pages, its `_sidebar.md` and its `_navbar.md`
 4. Add a card for it to `home.md`, linking to its `home.md`

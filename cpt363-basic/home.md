@@ -6,7 +6,7 @@
 
 ## What’s Happening This Week
 
-**[Module 4 – How to explore and communicate possible design solutions?](cpt363-basic/module-04.md)**
+**[Module 4 – How to explore and communicate possible design solutions?](/cpt363-basic/module-04.md)**
 
 ### Important Reminders
 * [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment due Tue Jun 12 11:59pm PT
@@ -21,7 +21,7 @@
 
 ## Looking Ahead to Next Week
 
-**[Module 5 – How to plan, conduct, and summarize usability tests?](cpt363-basic/module-05.md)**
+**[Module 5 – How to plan, conduct, and summarize usability tests?](/cpt363-basic/module-05.md)**
 
 ### Module 5 Required Reading
 

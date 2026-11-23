@@ -16,10 +16,10 @@ Is this your first online course? If so, you might find these articles of help:
 
 ### Things To Do
 
-1. Review the [Course Syllabus](cpt363-intermediate/syllabus.md) and note key dates.
-2. Look at the first [Module](cpt363-intermediate/home.md) before our first class.
-3. Explore the weekly [Schedule](cpt363-intermediate/schedule.md) to see upcoming topics and readings.
-4. Browse the [Topics](cpt363-intermediate/topics.md) page to see which week covers each topic.
+1. Review the [Course Syllabus](/cpt363-intermediate/syllabus.md) and note key dates.
+2. Look at the first [Module](/cpt363-intermediate/home.md) before our first class.
+3. Explore the weekly [Schedule](/cpt363-intermediate/schedule.md) to see upcoming topics and readings.
+4. Browse the [Topics](/cpt363-intermediate/topics.md) page to see which week covers each topic.
 
 ### Introductory Reading
 

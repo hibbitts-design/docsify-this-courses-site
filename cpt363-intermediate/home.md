@@ -3,13 +3,13 @@
 # CPT363-2
 
 > [!IMPORTANT]
-> The Project User Research Report assignment due date extended to **Jul 17th**. See the [Schedule](cpt363-intermediate/schedule.md) for that week's details.
+> The Project User Research Report assignment due date extended to **Jul 17th**. See the [Schedule](/cpt363-intermediate/schedule.md) for that week's details.
 
 <blockquote class="announcement">
 
 ## What’s Happening This Week
 
-**[Module 4 – How to explore and communicate possible design solutions?](cpt363-intermediate/module-04.md)**
+**[Module 4 – How to explore and communicate possible design solutions?](/cpt363-intermediate/module-04.md)**
 
 ### Important Reminders
 * [Journey Map](https://canvas.sfu.ca/courses/55288/assignments) assignment <span class='badge'>Tue Jun 12 11:59pm PT</span>
@@ -24,7 +24,7 @@
 
 ## Looking Ahead to Next Week
 
-**[Module 5 – How to plan, conduct, and summarize usability tests?](cpt363-intermediate/module-05.md)**
+**[Module 5 – How to plan, conduct, and summarize usability tests?](/cpt363-intermediate/module-05.md)**
 
 ### Module 5 Required Reading
 
